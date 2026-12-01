@@ -48,6 +48,7 @@ E --> F[Memoria final]
 Conoce la finalidad del módulo, la estructura de la memoria y las competencias que desarrollarás.
 
 [Abrir unidad](unidad-1/){ .md-button }
+
 ---
 
 ### Unidad 2 · Definición del proyecto
@@ -55,6 +56,7 @@ Conoce la finalidad del módulo, la estructura de la memoria y las competencias 
 Aprenderás a identificar problemas, analizar usuarios, definir objetivos y delimitar el alcance de una aplicación web.
 
 [Abrir unidad](unidad-2/){ .md-button }
+
 ---
 
 ### Unidad 3 · Planificación temporal
@@ -62,6 +64,7 @@ Aprenderás a identificar problemas, analizar usuarios, definir objetivos y deli
 Aprenderás a organizar las tareas, fases e hitos del proyecto, estimar tiempos de desarrollo y elaborar una planificación realista para su ejecución.
 
 [Abrir unidad](unidad-3/){ .md-button }
+
 ---
 
 ### Unidad 4 · Análisis DAFO y CAME.
@@ -69,12 +72,22 @@ Aprenderás a organizar las tareas, fases e hitos del proyecto, estimar tiempos 
 Aprenderás a evaluar la situación de tu proyecto mediante el análisis DAFO y a plantear acciones de mejora utilizando la metodología CAME.
 
 [Abrir unidad](unidad-4/){ .md-button }
+
 ---
 
-### Próximamente
+### Unidad 5 · Estudio de viabilidad
 
-- Unidad 5 · Estudio de viabilidad.
-- Unidad 6 · Elaboración de la memoria.
+Aprenderás a analizar si tu proyecto es viable desde el punto de vista técnico, económico, legal y organizativo, estimando costes y recursos y valorando los riesgos para justificar la decisión de llevarlo a cabo.
+
+[Abrir unidad](unidad-5/){ .md-button } 
+
+---
+
+### Unidad 6 · Elaboración de la memoria
+
+Aprenderás a estructurar y redactar la memoria final de tu proyecto, integrando los apartados trabajados en las unidades anteriores, cuidando la redacción, el formato y las referencias, y preparando el documento para su entrega.
+
+[Abrir unidad](unidad-6/){ .md-button } 
 
 ---
 
